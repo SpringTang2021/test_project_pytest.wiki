@@ -52,4 +52,7 @@ Welcome to the test_project_pytest wiki!
 
 ## pytest hook
  * https://docs.pytest.org/en/6.2.x/reference.html#hooks     
+
+## others
+ * pytest exit code: https://docs.pytest.org/en/7.1.x/reference/exit-codes.html
       
