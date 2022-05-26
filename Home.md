@@ -37,14 +37,20 @@ Welcome to the test_project_pytest wiki!
     * module: the fixture is destroyed during teardown of the last test in the module.
     * package: the fixture is destroyed during teardown of the last test in the package.
     * session: the fixture is destroyed at the end of the test session. 
-  * [attention] write the fixture function into conftest.py file
 * meanwhile pytest continues to support classic xunit-style setup. we can mix both styles.
   * https://docs.pytest.org/en/6.2.x/xunit_setup.html#xunitsetup
+
 
 ## assert
   * pytest use the standard Python assert for verifying expectations and values
   * pytest also support define your own assert by implementing the pytest_assertrepr_compare hook
     * https://docs.pytest.org/en/stable/how-to/assert.html#defining-your-own-explanation-for-failed-assertions
+
+## conftest.py
+  * conftest.py will be auto-discovered in test directory
+  * local conftest.py plugins contain directory-specific hook implementations
+  * pytest does not find conftest.py files in deeper nested sub directories at tool startup. It is usually a good idea to keep your conftest.py file in the top level test or project root directory.
+  * pytest hook： https://docs.pytest.org/en/6.2.x/reference.html#hooks    
 
 ## pytest logging
  * doc: https://docs.pytest.org/en/6.2.x/logging.html
@@ -53,7 +59,6 @@ Welcome to the test_project_pytest wiki!
 
  
 ## others
- * pytest hook： https://docs.pytest.org/en/6.2.x/reference.html#hooks    
  * pytest exit code: https://docs.pytest.org/en/7.1.x/reference/exit-codes.html
  * pytest API reference: https://docs.pytest.org/en/6.2.x/reference.html
       
