@@ -48,11 +48,12 @@ Welcome to the test_project_pytest wiki!
 
 ## pytest logging
  * doc: https://docs.pytest.org/en/6.2.x/logging.html
+ * pytest configuration option: https://docs.pytest.org/en/6.2.x/reference.html#configuration-options
 
 
-## pytest hook
- * https://docs.pytest.org/en/6.2.x/reference.html#hooks     
-
+ 
 ## others
+ * pytest hook： https://docs.pytest.org/en/6.2.x/reference.html#hooks    
  * pytest exit code: https://docs.pytest.org/en/7.1.x/reference/exit-codes.html
+ * pytest API reference: https://docs.pytest.org/en/6.2.x/reference.html
       
